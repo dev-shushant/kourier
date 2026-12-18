@@ -48,8 +48,8 @@ Capture requests and responses, inspect failures, analyze timings, mask sensitiv
 
 - **Distribution repository:** https://github.com/dev-shushant/kourier
 - **Source repository:** https://github.com/dev-shushant/kourier-kmp
-- **Current release:** [`v0.0.1`](https://github.com/dev-shushant/kourier/releases/tag/v0.0.1)
-- **Distribution:** Public Maven repository hosted on GitHub and Swift Package Manager. The examples below use published version `0.0.1`.
+- **Current release:** [`v0.0.4`](https://github.com/dev-shushant/kourier/releases/tag/v0.0.4)
+- **Distribution:** Public Maven repository hosted on GitHub and Swift Package Manager. The examples below use published version `0.0.4`.
 
 ---
 
@@ -123,12 +123,12 @@ dependencies {
 
     // Development / debug builds
     debugImplementation(
-        "dev.shushant.kourier:kourier-android:0.0.1"
+        "dev.shushant.kourier:kourier-android:0.0.4"
     )
 
     // Release builds
     releaseImplementation(
-        "dev.shushant.kourier:kourier-noop:0.0.1"
+        "dev.shushant.kourier:kourier-noop:0.0.4"
     )
 }
 ```
@@ -267,7 +267,7 @@ Enter:
 https://github.com/dev-shushant/kourier.git
 ```
 
-Select version `0.0.1` or an appropriate compatible version rule.
+Select version `0.0.4` or an appropriate compatible version rule.
 
 Add the `KourierIos` package product to your application target.
 
@@ -278,7 +278,7 @@ dependencies: [
 
     .package(
         url: "https://github.com/dev-shushant/kourier.git",
-        from: "0.0.1"
+        from: "0.0.4"
     )
 ]
 ```
@@ -1056,11 +1056,11 @@ Kourier provides an API-compatible Android no-op artifact:
 dependencies {
 
     debugImplementation(
-        "dev.shushant.kourier:kourier-android:0.0.1"
+        "dev.shushant.kourier:kourier-android:0.0.4"
     )
 
     releaseImplementation(
-        "dev.shushant.kourier:kourier-noop:0.0.1"
+        "dev.shushant.kourier:kourier-noop:0.0.4"
     )
 }
 ```
